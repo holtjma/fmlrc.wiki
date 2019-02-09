@@ -1,4 +1,6 @@
-# Quick Start test
+# Quick Start test - DEPRECATED
+
+This content will still work, but is not recommended due to dependency on `msbwt convert`.  Instead, we recommend using the built-in `fmlrc-convert` method.  For more information, refer to the [full example README](https://github.com/holtjma/fmlrc/blob/converter-tool/example/README.md).
 
 This document contains the necessary information to run fmlrc on a test set for _E. coli_.
 
